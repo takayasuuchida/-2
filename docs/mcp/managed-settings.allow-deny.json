@@ -1,0 +1,15 @@
+{
+  "allowedMcpServers": [
+    { "serverUrl": "https://api.githubcopilot.com/*" },
+    { "serverUrl": "https://mcp.sentry.dev/*" },
+    { "serverCommand": ["npx", "-y", "@modelcontextprotocol/server-filesystem", "."] },
+    { "serverCommand": ["python", "/usr/local/bin/approved-server.py"] },
+    { "serverUrl": "https://mcp.example.com/*" },
+    { "serverUrl": "https://*.internal.example.com/*" }
+  ],
+  "deniedMcpServers": [
+    { "serverName": "dangerous-server" },
+    { "serverCommand": ["npx", "-y", "unapproved-package"] },
+    { "serverUrl": "https://*.untrusted.example.com/*" }
+  ]
+}
